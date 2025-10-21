@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/WEB_Redux_basics/static/css/main.e6c13ad2.css",
+    "main.js": "/WEB_Redux_basics/static/js/main.30762d5b.js",
+    "index.html": "/WEB_Redux_basics/index.html",
+    "main.e6c13ad2.css.map": "/WEB_Redux_basics/static/css/main.e6c13ad2.css.map",
+    "main.30762d5b.js.map": "/WEB_Redux_basics/static/js/main.30762d5b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.30762d5b.js"
+  ]
+}
